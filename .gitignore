@@ -1,0 +1,26 @@
+# Ignore build outputs
+*.iso
+*.img
+*.qcow2
+*.fd
+*.xz
+*.gz
+*.tar
+
+# Ignore system dirs
+iso/
+bin/
+boot/
+dev/
+etc/
+lib/
+lib64/
+proc/
+run/
+sbin/
+sys/
+usr/
+var/
+root/
+rootfs/
+debootstrap/
